@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Joblib / model files
+*.pkl
+*.joblib
+
+# VS Code files
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.env
+/.vscode/
+.DS_Store
+thumbs.db
+
+# macOS
+.Spotlight-V100
+
+# Jupyter notebook checkpoint files
+.ipynb_checkpoints/
+
+# PyTorch
+*.pt
+*.pth
